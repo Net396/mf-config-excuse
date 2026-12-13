@@ -7,7 +7,7 @@ import os
 
 TEXT = (
     "Hello World was one line; the other 399 are so production can "
-    "change it to 'Hi' at 3 a.m. without paging me."
+    "change it to 'Hi' at 3 a.m. without paging me awake."
 )
 
 
